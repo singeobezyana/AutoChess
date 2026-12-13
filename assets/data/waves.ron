@@ -1,0 +1,93 @@
+[
+    (
+        round: 1,
+        title: "初试锋芒 · 金木小队",
+        reward_orb: Some(MetalOrb),
+        enemies: [
+            (unit_id: "iron_guard", star: 1, col: 3, row: 1, items: []),
+            (unit_id: "spirit_archer", star: 1, col: 4, row: 0, items: []),
+        ],
+    ),
+    (
+        round: 2,
+        title: "水火交锋",
+        reward_orb: Some(WaterOrb),
+        enemies: [
+            (unit_id: "stone_monk", star: 1, col: 3, row: 1, items: []),
+            (unit_id: "tide_acolyte", star: 1, col: 2, row: 0, items: []),
+            (unit_id: "ember_imp", star: 1, col: 4, row: 0, items: []),
+        ],
+    ),
+    (
+        round: 3,
+        title: "玄铁锋芒",
+        reward_orb: Some(FireOrb),
+        enemies: [
+            (unit_id: "iron_guard", star: 2, col: 2, row: 1, items: []),
+            (unit_id: "stone_monk", star: 1, col: 4, row: 1, items: []),
+            (unit_id: "blade_master", star: 1, col: 3, row: 1, items: [MetalOrb]),
+            (unit_id: "spirit_archer", star: 1, col: 5, row: 0, items: []),
+        ],
+    ),
+    (
+        round: 4,
+        title: "玄冰寒潮",
+        reward_orb: Some(EarthOrb),
+        enemies: [
+            (unit_id: "iron_guard", star: 2, col: 2, row: 1, items: [EarthOrb]),
+            (unit_id: "treant_warden", star: 1, col: 4, row: 1, items: []),
+            (unit_id: "frost_mage", star: 2, col: 3, row: 0, items: [WaterOrb]),
+            (unit_id: "tide_acolyte", star: 2, col: 5, row: 0, items: []),
+        ],
+    ),
+    (
+        round: 5,
+        title: "天雷熔岩阵",
+        reward_orb: Some(WoodOrb),
+        enemies: [
+            (unit_id: "quake_tauren", star: 2, col: 2, row: 1, items: [ThornDragonHeart]),
+            (unit_id: "treant_warden", star: 2, col: 4, row: 1, items: []),
+            (unit_id: "flame_dancer", star: 2, col: 3, row: 0, items: [OrbOfFlame]),
+            (unit_id: "ember_imp", star: 2, col: 5, row: 0, items: []),
+            (unit_id: "venom_druid", star: 1, col: 1, row: 0, items: []),
+        ],
+    ),
+    (
+        round: 6,
+        title: "圣光深渊军团",
+        reward_orb: Some(MetalOrb),
+        enemies: [
+            (unit_id: "gilded_paladin", star: 2, col: 2, row: 1, items: [OrbOfCorrosion]),
+            (unit_id: "quake_tauren", star: 2, col: 4, row: 1, items: [TitanAegis]),
+            (unit_id: "abyss_naga", star: 2, col: 3, row: 0, items: [OrbOfFrost]),
+            (unit_id: "frost_mage", star: 2, col: 5, row: 0, items: []),
+            (unit_id: "venom_druid", star: 2, col: 1, row: 0, items: [OrbOfSoul]),
+        ],
+    ),
+    (
+        round: 7,
+        title: "山丘焚天领主",
+        reward_orb: Some(FireOrb),
+        enemies: [
+            (unit_id: "mountain_king", star: 2, col: 3, row: 1, items: [TitanAegis]),
+            (unit_id: "gilded_paladin", star: 2, col: 2, row: 1, items: [PoJunGreatsword]),
+            (unit_id: "phoenix_lord", star: 2, col: 3, row: 0, items: [PolarStaff]),
+            (unit_id: "abyss_naga", star: 2, col: 5, row: 0, items: []),
+            (unit_id: "flame_dancer", star: 2, col: 1, row: 0, items: [OrbOfFlame]),
+            (unit_id: "treant_warden", star: 2, col: 4, row: 1, items: []),
+        ],
+    ),
+    (
+        round: 8,
+        title: "终极试炼 · 五行混沌大阵",
+        reward_orb: Some(WaterOrb),
+        enemies: [
+            (unit_id: "mountain_king", star: 2, col: 2, row: 1, items: [TitanAegis]),
+            (unit_id: "gilded_paladin", star: 2, col: 3, row: 1, items: [OrbOfCorrosion]),
+            (unit_id: "treant_warden", star: 2, col: 4, row: 1, items: [ThornDragonHeart]),
+            (unit_id: "abyss_naga", star: 2, col: 2, row: 0, items: [OrbOfFrost]),
+            (unit_id: "phoenix_lord", star: 2, col: 4, row: 0, items: [SunfireRelic]),
+            (unit_id: "wuji_archon", star: 2, col: 3, row: 0, items: [MagmaCore]),
+        ],
+    ),
+]

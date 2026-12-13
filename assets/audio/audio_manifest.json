@@ -1,0 +1,77 @@
+{
+  "provider": "local-synth-bgm-bed",
+  "tracks": [
+    {
+      "file": "assets/audio/bgm_prep.wav",
+      "duration_s": 24.0,
+      "rms_dbfs": -22.56,
+      "bytes": 1058444
+    },
+    {
+      "file": "assets/audio/bgm_combat.wav",
+      "duration_s": 16.0,
+      "rms_dbfs": -19.81,
+      "bytes": 705644
+    },
+    {
+      "file": "assets/audio/sfx_buy.wav",
+      "duration_s": 0.3,
+      "rms_dbfs": -15.99,
+      "bytes": 13274
+    },
+    {
+      "file": "assets/audio/sfx_star_up.wav",
+      "duration_s": 0.68,
+      "rms_dbfs": -15.55,
+      "bytes": 30032
+    },
+    {
+      "file": "assets/audio/sfx_craft.wav",
+      "duration_s": 0.55,
+      "rms_dbfs": -15.49,
+      "bytes": 24298
+    },
+    {
+      "file": "assets/audio/sfx_deploy.wav",
+      "duration_s": 0.16,
+      "rms_dbfs": -19.02,
+      "bytes": 7100
+    },
+    {
+      "file": "assets/audio/sfx_attack_melee.wav",
+      "duration_s": 0.13,
+      "rms_dbfs": -22.08,
+      "bytes": 5776
+    },
+    {
+      "file": "assets/audio/sfx_attack_ranged.wav",
+      "duration_s": 0.11,
+      "rms_dbfs": -25.18,
+      "bytes": 4894
+    },
+    {
+      "file": "assets/audio/sfx_spell.wav",
+      "duration_s": 0.45,
+      "rms_dbfs": -17.53,
+      "bytes": 19888
+    },
+    {
+      "file": "assets/audio/sfx_freeze.wav",
+      "duration_s": 0.34,
+      "rms_dbfs": -21.06,
+      "bytes": 15038
+    },
+    {
+      "file": "assets/audio/sfx_victory.wav",
+      "duration_s": 0.9,
+      "rms_dbfs": -16.52,
+      "bytes": 39734
+    },
+    {
+      "file": "assets/audio/sfx_defeat.wav",
+      "duration_s": 0.98,
+      "rms_dbfs": -17.68,
+      "bytes": 43262
+    }
+  ]
+}

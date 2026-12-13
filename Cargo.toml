@@ -1,0 +1,41 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/game_core",
+    "crates/game_server",
+    "crates/game_client",
+]
+exclude = [
+    "tools/examples/verus/cargo-lib",
+    "vendor/ohmyrust",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+bevy_ecs = "0.15"
+fixed = { version = "1.28", features = ["serde"] }
+hexx = { version = "0.19", features = ["serde"] }
+pathfinding = "4.12"
+rand = "0.8"
+rand_chacha = { version = "0.3", features = ["serde1"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+ron = "0.8"
+thiserror = "2.0"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+await_holding_lock = "deny"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3

@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Launcher for the project-pinned Verus release in tools/verus.
+set -euo pipefail
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+exec "$root/tools/verus/verus" "$@"

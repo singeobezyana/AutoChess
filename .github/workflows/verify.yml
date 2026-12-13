@@ -1,0 +1,56 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verus:
+    # arm64 runner matches the macOS release asset; Verus installs its own
+    # pinned rustc toolchain, so the runner's default toolchain is irrelevant.
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - run: .dsh/skills/rust-verification-toolkit/scripts/install-verus.sh --root .
+      - run: tools/examples/verus/run.sh
+      - name: cargo verus
+        run: cd tools/examples/verus/cargo-lib && PATH="$GITHUB_WORKSPACE/bin:$PATH" cargo verus verify
+      - name: unit tests on verified code
+        run: cd tools/examples/verus/cargo-lib && cargo test
+
+  anneal:
+    # Anneal verification (and `cargo anneal setup`) needs x86-64 Linux + glibc.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo install --locked cargo-anneal --version 0.2.0-alpha.18
+      - run: cargo anneal setup
+      - name: verify scalar example
+        run: |
+          cargo anneal verify \
+            --request tools/examples/anneal/scalar/request.json \
+            --receipt-out tools/examples/anneal/scalar/receipt.json
+      - name: audit receipt offline
+        run: |
+          cargo anneal inspect tools/examples/anneal/scalar/receipt.json \
+            --allow-anneal-unstable=mir_ast,mir_semantics,refinement
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anneal-receipt
+          path: tools/examples/anneal/scalar/receipt.json
+          if-no-files-found: warn
+
+  hygiene:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo install --locked ohmyrust
+      - run: ohmyrust doctor .
+      - run: ohmyrust audit --cwd tools/examples/verus/cargo-lib
